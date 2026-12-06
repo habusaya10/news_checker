@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:41:50.033912+00:00",
+  "updated_at": "2026-12-06T18:39:43.116814+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -17499,7 +17499,7 @@
     },
     {
       "symbol": "184A.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.manabi-aid.jp/"
+      "reason": "503 Server Error: Service Temporarily Unavailable for url: https://www.manabi-aid.jp/"
     },
     {
       "symbol": "1853.T",
@@ -17963,7 +17963,7 @@
     },
     {
       "symbol": "2927.T",
-      "reason": "HTTPSConnectionPool(host='www.ams-life.co.jp', port=443): Read timed out. (read timeout=15)"
+      "reason": "403 Client Error: Forbidden for url: https://www.ams-life.co.jp/"
     },
     {
       "symbol": "2928@S.T",
@@ -18586,6 +18586,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3766.T",
+      "reason": "HTTPSConnectionPool(host='www.sdcj.co.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
       "symbol": "3791.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18962,10 +18966,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "4396.T",
-      "reason": "500 Server Error: Internal Server Error for url: https://www.sts-hd.co.jp/"
-    },
-    {
       "symbol": "4397.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19155,7 +19155,7 @@
     },
     {
       "symbol": "4615.T",
-      "reason": "HTTPSConnectionPool(host='www.shintopaint.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL] record layer fail"
+      "reason": "403 Client Error: Forbidden for url: https://www.shintopaint.co.jp/"
     },
     {
       "symbol": "4619.T",
@@ -19639,7 +19639,7 @@
     },
     {
       "symbol": "5885.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "502 Server Error: Bad Gateway for url: https://info.gdep.co.jp/"
     },
     {
       "symbol": "5889.T",
@@ -19959,7 +19959,7 @@
     },
     {
       "symbol": "6317.T",
-      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V"
+      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kiw.co.jp', po"
     },
     {
       "symbol": "6322.T",
@@ -20226,10 +20226,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "6632.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.jvckenwood.com/jp/"
-    },
-    {
       "symbol": "6645.T",
       "reason": "403 Client Error: Forbidden for url: https://www.omron.com/"
     },
@@ -20380,10 +20376,6 @@
     {
       "symbol": "6806.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "6807.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.jae.com/"
     },
     {
       "symbol": "6809.T",
@@ -20600,6 +20592,10 @@
     {
       "symbol": "7044.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "7057.T",
+      "reason": "HTTPSConnectionPool(host='www.ncn-se.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "7063.T",
@@ -21786,10 +21782,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "9160.T",
-      "reason": "HTTPSConnectionPool(host='onthepage.jp', port=443): Read timed out."
-    },
-    {
       "symbol": "9171.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -21968,6 +21960,10 @@
     {
       "symbol": "9501.T",
       "reason": "403 Client Error: Forbidden for url: https://www.tepco.co.jp/"
+    },
+    {
+      "symbol": "9502.T",
+      "reason": "HTTPSConnectionPool(host='www.chuden.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "9503.T",
