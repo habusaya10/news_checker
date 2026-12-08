@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:30:14.178499+00:00",
+  "updated_at": "2026-12-08T22:05:46.056791+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -7818,12 +7818,6 @@
       "auto": true
     },
     {
-      "name": "DIGITAL KNOWLEDGE CO LTD",
-      "url": "https://www.digital-knowledge.co.jp/archives/category/news/",
-      "symbol": "507A.T",
-      "auto": true
-    },
-    {
       "name": "YOKOHAMA RUBBER CO",
       "url": "https://www.y-yokohama.com/release/?lang=ja",
       "symbol": "5101.T",
@@ -10273,7 +10267,7 @@
     },
     {
       "name": "KANEMATSU ENGINEERING CO LTD",
-      "url": "https://www.kanematsu-eng.jp/news/261001eco",
+      "url": "https://www.kanematsu-eng.jp/news/261117hr",
       "symbol": "6402.T",
       "auto": true
     },
@@ -13509,12 +13503,6 @@
       "symbol": "7877.T",
       "per": 8.349353,
       "pbr": 0.36566794,
-      "auto": true
-    },
-    {
-      "name": "KOHSAI CO LTD",
-      "url": "https://www.kohsai-qq.co.jp/information/category/news/",
-      "symbol": "7878.T",
       "auto": true
     },
     {
@@ -17492,6 +17480,10 @@
       "reason": "公式サイトURLなし"
     },
     {
+      "symbol": "1833.T",
+      "reason": "503 Server Error: Service Temporarily Unavailable for url: https://www.okumuragumi.co.jp/"
+    },
+    {
       "symbol": "1835.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -17714,10 +17706,6 @@
     {
       "symbol": "231A@F.T",
       "reason": "公式サイトURLなし"
-    },
-    {
-      "symbol": "2326.T",
-      "reason": "504 Server Error: Gateway Time-out for url: https://www.daj.jp/"
     },
     {
       "symbol": "2332.T",
@@ -18077,7 +18065,7 @@
     },
     {
       "symbol": "3048.T",
-      "reason": "HTTPSConnectionPool(host='www.biccamera.co.jp', port=443): Read timed out. (read timeout=15)"
+      "reason": "HTTPSConnectionPool(host='biccamera.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI"
     },
     {
       "symbol": "304A.T",
@@ -18580,10 +18568,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "3723.T",
-      "reason": "HTTPSConnectionPool(host='www.falcom.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF"
-    },
-    {
       "symbol": "3747.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18668,6 +18652,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3927.T",
+      "reason": "HTTPSConnectionPool(host='www.fuva-brain.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
+    },
+    {
       "symbol": "3933.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18732,8 +18720,12 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "4011.T",
+      "reason": "HTTPSConnectionPool(host='www.headwaters.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
+    },
+    {
       "symbol": "4017.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "503 Server Error: Service Temporarily Unavailable for url: https://www.creema.jp/"
     },
     {
       "symbol": "4018@F.T",
@@ -18766,10 +18758,6 @@
     {
       "symbol": "4047.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "4055.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.tecsvc.co.jp/"
     },
     {
       "symbol": "4058.T",
@@ -19305,7 +19293,7 @@
     },
     {
       "symbol": "4875.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "symbol": "4881.T",
@@ -20093,7 +20081,7 @@
     },
     {
       "symbol": "6432.T",
-      "reason": "HTTPSConnectionPool(host='www.takeuchi-mfg.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='w"
+      "reason": "HTTPSConnectionPool(host='www.takeuchi-mfg.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL] record layer fai"
     },
     {
       "symbol": "6444.T",
@@ -20270,6 +20258,10 @@
     {
       "symbol": "6629.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "6632.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.jvckenwood.com/jp/"
     },
     {
       "symbol": "6645.T",
@@ -20624,6 +20616,10 @@
       "reason": "HTTPSConnectionPool(host='kanadevia.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICA"
     },
     {
+      "symbol": "7011@S.T",
+      "reason": "公式サイトURLなし"
+    },
+    {
       "symbol": "7012.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20761,7 +20757,7 @@
     },
     {
       "symbol": "7212.T",
-      "reason": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "7218.T",
@@ -22044,6 +22040,10 @@
       "reason": "403 Client Error: Forbidden for url: https://www.osakagas.co.jp/"
     },
     {
+      "symbol": "9533.T",
+      "reason": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/"
+    },
+    {
       "symbol": "9536.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -22261,7 +22261,7 @@
     },
     {
       "symbol": "9997.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.belluna.co.jp/"
+      "reason": "HTTPSConnectionPool(host='belluna.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='belluna.co"
     }
   ]
 }
