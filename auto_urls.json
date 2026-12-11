@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T00:50:55.789649+00:00",
+  "updated_at": "2026-12-11T03:19:00.784827+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -11106,6 +11106,12 @@
       "auto": true
     },
     {
+      "name": "674A.T",
+      "url": "https://beyont.jp/news/20261208-200000/",
+      "symbol": "674A.T",
+      "auto": true
+    },
+    {
       "name": "SHARP CORP",
       "url": "https://corporate.jp.sharp/news/",
       "symbol": "6753.T",
@@ -15438,6 +15444,12 @@
       "auto": true
     },
     {
+      "name": "KEIFUKU ELECTRIC RAILROAD CO",
+      "url": "https://www.keifuku.co.jp/newsrelease.php",
+      "symbol": "9049.T",
+      "auto": true
+    },
+    {
       "name": "SENKON LOGISTICS CO",
       "url": "https://www.senkon.co.jp/news/2026/08/10/post-6303/",
       "symbol": "9051.T",
@@ -15789,12 +15801,6 @@
       "name": "MEDIA RESEARCH INSTITUTE INC",
       "url": "https://www.mediasouken.co.jp/news/20251002/",
       "symbol": "9242.T",
-      "auto": true
-    },
-    {
-      "name": "FT HOLDINGS CO INC",
-      "url": "https://www.fjt-hd.co.jp/news/index.php?y=2026",
-      "symbol": "9243.T",
       "auto": true
     },
     {
@@ -17973,7 +17979,7 @@
     },
     {
       "symbol": "2927.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.ams-life.co.jp/"
+      "reason": "HTTPSConnectionPool(host='www.ams-life.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "2928@S.T",
@@ -18428,6 +18434,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3495.T",
+      "reason": "HTTPSConnectionPool(host='www.koryo-j.co.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
       "symbol": "3496.T",
       "reason": "HTTPSConnectionPool(host='www.azoom.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICAT"
     },
@@ -18513,7 +18523,7 @@
     },
     {
       "symbol": "3636.T",
-      "reason": "404 Client Error: Not Found for url: https://www.mri.co.jp/"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "3639.T",
@@ -18874,6 +18884,14 @@
     {
       "symbol": "4256.T",
       "reason": "403 Client Error: Forbidden for url: https://cynd.co.jp/"
+    },
+    {
+      "symbol": "4258.T",
+      "reason": "523 Server Error: <none> for url: https://www.amiya.co.jp/"
+    },
+    {
+      "symbol": "4262.T",
+      "reason": "523 Server Error: <none> for url: https://www.niftylifestyle.co.jp/"
     },
     {
       "symbol": "4265.T",
@@ -19302,10 +19320,6 @@
     {
       "symbol": "4888.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "4914.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.takasago.com/"
     },
     {
       "symbol": "4918.T",
@@ -20005,7 +20019,7 @@
     },
     {
       "symbol": "6367.T",
-      "reason": "公式サイトURLなし"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6368.T",
@@ -20329,7 +20343,7 @@
     },
     {
       "symbol": "6754.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "HTTPSConnectionPool(host='www.anritsu.com', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "6758.T",
@@ -20378,10 +20392,6 @@
     {
       "symbol": "6806.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "6807.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.jae.com/"
     },
     {
       "symbol": "6809.T",
@@ -20453,7 +20463,7 @@
     },
     {
       "symbol": "6866.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.hioki.com/jp-ja"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6867.T",
@@ -20492,6 +20502,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "690A.T",
+      "reason": "公式サイトURLなし"
+    },
+    {
       "symbol": "6914.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20504,6 +20518,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "691A.T",
+      "reason": "公式サイトURLなし"
+    },
+    {
       "symbol": "6923.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20514,6 +20532,10 @@
     {
       "symbol": "6929.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "692A.T",
+      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "6932.T",
@@ -20540,12 +20562,20 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "696A.T",
+      "reason": "公式サイトURLなし"
+    },
+    {
       "symbol": "6971.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6977.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "697A.T",
+      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "6981.T",
@@ -20584,12 +20614,28 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "701A.T",
+      "reason": "公式サイトURLなし"
+    },
+    {
+      "symbol": "702A.T",
+      "reason": "公式サイトURLなし"
+    },
+    {
       "symbol": "7030.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "7031.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "7034.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "703A.T",
+      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "7042.T",
@@ -20598,6 +20644,10 @@
     {
       "symbol": "7044.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "704A.T",
+      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "7063.T",
@@ -20642,6 +20692,10 @@
     {
       "symbol": "7096.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "709A.T",
+      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "7114.T",
@@ -20698,6 +20752,10 @@
     {
       "symbol": "7196.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "7198.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.sbiaruhi-group.jp/"
     },
     {
       "symbol": "7201.T",
@@ -20802,6 +20860,10 @@
     {
       "symbol": "7314.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "7326.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.sbiig.co.jp/"
     },
     {
       "symbol": "7327.T",
@@ -21000,6 +21062,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "7613.T",
+      "reason": "HTTPSConnectionPool(host='www.siix.co.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
       "symbol": "7615.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -21074,10 +21140,6 @@
     {
       "symbol": "7725.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "7727.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.oval.co.jp/"
     },
     {
       "symbol": "7730.T",
@@ -21449,7 +21511,7 @@
     },
     {
       "symbol": "8354.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://www.fukuoka-fg.com/"
     },
     {
       "symbol": "8358.T",
@@ -21497,7 +21559,7 @@
     },
     {
       "symbol": "8473.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://www.sbigroup.co.jp/"
     },
     {
       "symbol": "8524.T",
@@ -21621,7 +21683,7 @@
     },
     {
       "symbol": "8848.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "HTTPSConnectionPool(host='www.leopalace21.com', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "8869.T",
@@ -21733,10 +21795,6 @@
     },
     {
       "symbol": "9041.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "9049.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
