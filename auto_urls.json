@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:19:00.784827+00:00",
+  "updated_at": "2026-12-13T01:51:58.692722+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -9506,6 +9506,12 @@
       "auto": true
     },
     {
+      "name": "DMG MORI CO LTD",
+      "url": "https://www.dmgmori.co.jp/products/list/contents_type=596",
+      "symbol": "6141.T",
+      "auto": true
+    },
+    {
       "name": "SODICK CO LTD",
       "url": "https://www.sodick.co.jp/ir/irnews.html",
       "symbol": "6143.T",
@@ -10784,6 +10790,12 @@
       "auto": true
     },
     {
+      "name": "SANOH INDUSTRIAL CO",
+      "url": "https://www.sanoh.com/ir/individual-investors",
+      "symbol": "6584.T",
+      "auto": true
+    },
+    {
       "name": "MAKITA CORP",
       "url": "https://www.makita.co.jp/ir/index.html",
       "symbol": "6586.T",
@@ -10889,7 +10901,7 @@
     },
     {
       "name": "JVCKENWOOD CORPORATION",
-      "url": "https://www.jvckenwood.com/jp/ir/",
+      "url": "https://www.jvckenwood.com/jp/press/",
       "symbol": "6632.T",
       "auto": true
     },
@@ -17618,10 +17630,6 @@
       "reason": "公式サイトURLなし"
     },
     {
-      "symbol": "2000.T",
-      "reason": "公式サイトURLなし"
-    },
-    {
       "symbol": "2003.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18434,10 +18442,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "3495.T",
-      "reason": "HTTPSConnectionPool(host='www.koryo-j.co.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "3496.T",
       "reason": "HTTPSConnectionPool(host='www.azoom.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICAT"
     },
@@ -18886,14 +18890,6 @@
       "reason": "403 Client Error: Forbidden for url: https://cynd.co.jp/"
     },
     {
-      "symbol": "4258.T",
-      "reason": "523 Server Error: <none> for url: https://www.amiya.co.jp/"
-    },
-    {
-      "symbol": "4262.T",
-      "reason": "523 Server Error: <none> for url: https://www.niftylifestyle.co.jp/"
-    },
-    {
       "symbol": "4265.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18944,6 +18940,10 @@
     {
       "symbol": "436A.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "4371.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.cct-inc.co.jp/"
     },
     {
       "symbol": "4372.T",
@@ -19011,7 +19011,7 @@
     },
     {
       "symbol": "4432.T",
-      "reason": "HTTPSConnectionPool(host='www.wingarc.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "4437.T",
@@ -19366,10 +19366,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "4995@F.T",
-      "reason": "公式サイトURLなし"
-    },
-    {
       "symbol": "5015.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19452,6 +19448,10 @@
     {
       "symbol": "519A.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "5204.T",
+      "reason": "HTTPSConnectionPool(host='www.ishizuka.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.i"
     },
     {
       "symbol": "5232.T",
@@ -19858,10 +19858,6 @@
       "reason": "HTTPSConnectionPool(host='www.dijet.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dije"
     },
     {
-      "symbol": "6141.T",
-      "reason": "HTTPSConnectionPool(host='www.dmgmori.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI"
-    },
-    {
       "symbol": "6146.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19975,7 +19971,7 @@
     },
     {
       "symbol": "6317.T",
-      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V"
+      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kiw.co.jp', po"
     },
     {
       "symbol": "6322.T",
@@ -20206,10 +20202,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "6584.T",
-      "reason": "HTTPSConnectionPool(host='www.sanoh.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICA"
-    },
-    {
       "symbol": "6590.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20343,7 +20335,7 @@
     },
     {
       "symbol": "6754.T",
-      "reason": "HTTPSConnectionPool(host='www.anritsu.com', port=443): Read timed out. (read timeout=15)"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6758.T",
@@ -20410,14 +20402,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "682A.T",
-      "reason": "公式サイトURLなし"
-    },
-    {
-      "symbol": "683A.T",
-      "reason": "公式サイトURLなし"
-    },
-    {
       "symbol": "6841.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20444,10 +20428,6 @@
     {
       "symbol": "6857.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "685A.T",
-      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "6861.T",
@@ -20484,10 +20464,6 @@
     {
       "symbol": "6894.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "689A.T",
-      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "6902.T",
@@ -21060,10 +21036,6 @@
     {
       "symbol": "7611.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "7613.T",
-      "reason": "HTTPSConnectionPool(host='www.siix.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "7615.T",
@@ -21683,7 +21655,7 @@
     },
     {
       "symbol": "8848.T",
-      "reason": "HTTPSConnectionPool(host='www.leopalace21.com', port=443): Read timed out. (read timeout=15)"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "8869.T",
@@ -22052,6 +22024,10 @@
     {
       "symbol": "9532.T",
       "reason": "403 Client Error: Forbidden for url: https://www.osakagas.co.jp/"
+    },
+    {
+      "symbol": "9533.T",
+      "reason": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/"
     },
     {
       "symbol": "9536.T",
