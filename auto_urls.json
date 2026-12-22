@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:44:40.606100+00:00",
+  "updated_at": "2026-12-22T17:32:32.817579+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -11952,6 +11952,12 @@
       "auto": true
     },
     {
+      "name": "711A.T",
+      "url": "https://www.unitecfoods.co.jp/information/ir.html",
+      "symbol": "711A.T",
+      "auto": true
+    },
+    {
       "name": "SHINKO INC",
       "url": "https://www.kk-shinko.com/news/2026/08/000151.html",
       "symbol": "7120.T",
@@ -17704,16 +17710,12 @@
       "reason": "公式サイトURLなし"
     },
     {
-      "symbol": "2117.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.wellneo-sugar.co.jp/"
+      "symbol": "2121.T",
+      "reason": "503 Server Error: Service Temporarily Unavailable for url: https://mixi.co.jp/"
     },
     {
       "symbol": "2124.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "212A.T",
-      "reason": "403 Client Error: Forbidden for url: https://fiteasy.co.jp/"
     },
     {
       "symbol": "2130.T",
@@ -17757,7 +17759,7 @@
     },
     {
       "symbol": "2206.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.glico.com/global/"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "2216.T",
@@ -18057,7 +18059,7 @@
     },
     {
       "symbol": "2927.T",
-      "reason": "HTTPSConnectionPool(host='www.ams-life.co.jp', port=443): Read timed out. (read timeout=15)"
+      "reason": "403 Client Error: Forbidden for url: https://www.ams-life.co.jp/"
     },
     {
       "symbol": "2928@S.T",
@@ -18672,6 +18674,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3723.T",
+      "reason": "HTTPSConnectionPool(host='www.falcom.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF"
+    },
+    {
       "symbol": "3747.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18761,7 +18767,7 @@
     },
     {
       "symbol": "3939.T",
-      "reason": "HTTPSConnectionPool(host='www.kanamic.net', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "3940.T",
@@ -19117,7 +19123,7 @@
     },
     {
       "symbol": "4441.T",
-      "reason": "HTTPSConnectionPool(host='tobila.com', port=443): Read timed out. (read timeout=15)"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "4442.T",
@@ -19354,6 +19360,10 @@
     {
       "symbol": "4763.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "4765.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.sbiglobalam.co.jp/"
     },
     {
       "symbol": "4777.T",
@@ -20160,10 +20170,6 @@
       "reason": "HTTPSConnectionPool(host='www.sanden.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF"
     },
     {
-      "symbol": "6455.T",
-      "reason": "503 Server Error: Service Temporarily Unavailable for url: https://www.morita119.com/"
-    },
-    {
       "symbol": "6457.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20256,10 +20262,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "6539.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
       "symbol": "653A.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20330,10 +20332,6 @@
     {
       "symbol": "6629.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "6632.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.jvckenwood.com/"
     },
     {
       "symbol": "6645.T",
@@ -20482,10 +20480,6 @@
     {
       "symbol": "6786.T",
       "reason": "HTTPSConnectionPool(host='www.rvh.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.rvh.jp', "
-    },
-    {
-      "symbol": "6797.T",
-      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6798.T",
@@ -20770,6 +20764,10 @@
     {
       "symbol": "7114.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "7129.T",
+      "reason": "HTTPSConnectionPool(host='www.merhalsa-hd.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.m"
     },
     {
       "symbol": "7131.T",
@@ -21480,10 +21478,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "8143.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
       "symbol": "8144.T",
       "reason": "403 Client Error: Forbidden for url: https://www.dg-hd.jp/"
     },
@@ -21565,7 +21559,7 @@
     },
     {
       "symbol": "8303.T",
-      "reason": "HTTPSConnectionPool(host='www.sbishinseibank.co.jp', port=443): Read timed out. (read timeout=15)"
+      "reason": "403 Client Error: Forbidden for url: https://www.sbishinseibank.co.jp/"
     },
     {
       "symbol": "8308.T",
@@ -21972,6 +21966,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "9225.T",
+      "reason": "HTTPSConnectionPool(host='www.bridge-group.co.jp', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ww"
+    },
+    {
       "symbol": "9241.T",
       "reason": "403 Client Error: Forbidden for url: https://www.futurelink.co.jp/"
     },
@@ -22034,10 +22032,6 @@
     {
       "symbol": "9344.T",
       "reason": "403 Client Error: Forbidden for url: https://axc-g.co.jp/"
-    },
-    {
-      "symbol": "9347.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.nkanzaihd.co.jp/"
     },
     {
       "symbol": "9348.T",
@@ -22212,6 +22206,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "9687.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.ksk.co.jp/"
+    },
+    {
       "symbol": "9692.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -22306,6 +22304,10 @@
     {
       "symbol": "9896.T",
       "reason": "403 Client Error: Forbidden for url: https://www.jkhd.co.jp/"
+    },
+    {
+      "symbol": "9902.T",
+      "reason": "HTTPSConnectionPool(host='www.nichiden.com', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "9929.T",
