@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:32:32.817579+00:00",
+  "updated_at": "2026-12-23T17:22:36.510225+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -171,6 +171,12 @@
       "name": "GIFU LANDSCAPE ARCHITECT CO LTD",
       "url": "https://www.gifu-zohen.co.jp/news/2791.html",
       "symbol": "1438.T",
+      "auto": true
+    },
+    {
+      "name": "ISHIN CO LTD",
+      "url": "https://ishin1853.co.jp/ir",
+      "symbol": "143A.T",
       "auto": true
     },
     {
@@ -1951,7 +1957,7 @@
     },
     {
       "name": "NIHON SUIDO CONSULTANTS CO LTD",
-      "url": "https://www.nissuicon.co.jp/news/",
+      "url": "https://www.nissuicon.co.jp/news/20220603_01.html",
       "symbol": "261A.T",
       "auto": true
     },
@@ -3361,6 +3367,12 @@
       "name": "HOSHINO RESORTS REIT INC",
       "url": "https://www.hoshinoresorts-reit.com/ja/ir/calendar.html",
       "symbol": "3287.T",
+      "auto": true
+    },
+    {
+      "name": "OPEN HOUSE GROUP CO LTD",
+      "url": "https://openhouse-group.co.jp/ir/press.html",
+      "symbol": "3288.T",
       "auto": true
     },
     {
@@ -6173,7 +6185,7 @@
     },
     {
       "name": "SYSTEM SUPPORT HOLDINGS INC",
-      "url": "https://www.sts-hd.co.jp/ir/calendar/",
+      "url": "https://www.sts-hd.co.jp/news/4914/",
       "symbol": "4396.T",
       "auto": true
     },
@@ -8188,6 +8200,12 @@
       "auto": true
     },
     {
+      "name": "NIPPON CARBON CO",
+      "url": "https://www.carbon.co.jp/ir/",
+      "symbol": "5302.T",
+      "auto": true
+    },
+    {
       "name": "SEC CARBON LIMITED",
       "url": "https://www.sec-carbon.com/news/?cat_id=8",
       "symbol": "5304.T",
@@ -9367,7 +9385,7 @@
     },
     {
       "name": "IBJ INC",
-      "url": "https://www.ibjapan.jp/information/category/information",
+      "url": "https://www.ibjapan.jp/ir/",
       "symbol": "6071.T",
       "auto": true
     },
@@ -12069,6 +12087,12 @@
       "name": "716A.T",
       "url": "https://www.landpia.co.jp/news/6%e6%9c%885%e6%97%a5%ef%bc%88%e9%87%91%ef%bc%89%e3%80%80%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e7%9f%ad%e7%b8%ae%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/",
       "symbol": "716A.T",
+      "auto": true
+    },
+    {
+      "name": "CHUOU INTERNATIONAL GROUP CO LT",
+      "url": "https://www.cig-ins.co.jp/ir/ir/",
+      "symbol": "7170.T",
       "auto": true
     },
     {
@@ -17494,10 +17518,6 @@
       "reason": "403 Client Error: Forbidden for url: https://corp.robothome.jp/"
     },
     {
-      "symbol": "143A.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
       "symbol": "1443.T",
       "reason": "HTTPSConnectionPool(host='www.giken-hd.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERT"
     },
@@ -17855,7 +17875,7 @@
     },
     {
       "symbol": "2435.T",
-      "reason": "HTTPSConnectionPool(host='www.cedar-web.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI"
+      "reason": "HTTPSConnectionPool(host='www.cedar-web.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTI"
     },
     {
       "symbol": "2437.T",
@@ -18059,7 +18079,7 @@
     },
     {
       "symbol": "2927.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.ams-life.co.jp/"
+      "reason": "HTTPSConnectionPool(host='www.ams-life.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "2928@S.T",
@@ -18115,10 +18135,6 @@
     },
     {
       "symbol": "2993.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "2997.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -18354,10 +18370,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "3288.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
       "symbol": "3290.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18392,10 +18404,6 @@
     {
       "symbol": "3359.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "3370.T",
-      "reason": "HTTPSConnectionPool(host='www.fujitacorp.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
     },
     {
       "symbol": "3372.T",
@@ -18674,10 +18682,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "3723.T",
-      "reason": "HTTPSConnectionPool(host='www.falcom.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF"
-    },
-    {
       "symbol": "3747.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18950,10 +18954,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "4224.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
       "symbol": "4229.T",
       "reason": "HTTPSConnectionPool(host='www.gunei-chemical.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL"
     },
@@ -19222,10 +19222,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "4564.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
       "symbol": "4565.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19372,6 +19368,10 @@
     {
       "symbol": "4783.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "4784.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://internet.gmo/"
     },
     {
       "symbol": "4792.T",
@@ -19603,10 +19603,6 @@
     },
     {
       "symbol": "5283.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "5302.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -20490,6 +20486,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "6807.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
       "symbol": "6809.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20702,6 +20702,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "7046.T",
+      "reason": "502 Server Error: Bad Gateway for url: https://www.tdse.jp/"
+    },
+    {
       "symbol": "705A.T",
       "reason": "公式サイトURLなし"
     },
@@ -20764,10 +20768,6 @@
     {
       "symbol": "7114.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "7129.T",
-      "reason": "HTTPSConnectionPool(host='www.merhalsa-hd.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.m"
     },
     {
       "symbol": "7131.T",
@@ -21542,6 +21542,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "8275.T",
+      "reason": "502 Server Error: Bad Gateway for url: https://www.forval.co.jp/"
+    },
+    {
       "symbol": "8282.T",
       "reason": "403 Client Error: Forbidden for url: https://www.ksdenki.co.jp/"
     },
@@ -21966,10 +21970,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "9225.T",
-      "reason": "HTTPSConnectionPool(host='www.bridge-group.co.jp', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ww"
-    },
-    {
       "symbol": "9241.T",
       "reason": "403 Client Error: Forbidden for url: https://www.futurelink.co.jp/"
     },
@@ -22102,6 +22102,10 @@
       "reason": "HTTPSConnectionPool(host='www.forvaltel.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www."
     },
     {
+      "symbol": "9449.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://group.gmo/"
+    },
+    {
       "symbol": "9466.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -22206,10 +22210,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "9687.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.ksk.co.jp/"
-    },
-    {
       "symbol": "9692.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -22244,6 +22244,10 @@
     {
       "symbol": "9788.T",
       "reason": "HTTPSConnectionPool(host='www.nacoo.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICA"
+    },
+    {
+      "symbol": "9790.T",
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "9795.T",
@@ -22304,10 +22308,6 @@
     {
       "symbol": "9896.T",
       "reason": "403 Client Error: Forbidden for url: https://www.jkhd.co.jp/"
-    },
-    {
-      "symbol": "9902.T",
-      "reason": "HTTPSConnectionPool(host='www.nichiden.com', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "9929.T",
