@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:36:10.340135+00:00",
+  "updated_at": "2026-12-27T16:46:49.455185+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -18955,7 +18955,7 @@
     },
     {
       "symbol": "4248.T",
-      "reason": "HTTPSConnectionPool(host='www.takemotopkg.com', port=443): Max retries exceeded with url: /ja (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "4250@F.T",
@@ -19060,6 +19060,10 @@
     {
       "symbol": "4397.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "4409.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://toho-chem.co.jp/"
     },
     {
       "symbol": "4414.T",
@@ -19790,6 +19794,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "5946.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.chofu.co.jp/"
+    },
+    {
       "symbol": "5950.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20118,10 +20126,6 @@
       "reason": "HTTPSConnectionPool(host='www.nikkiso.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE"
     },
     {
-      "symbol": "6380.T",
-      "reason": "HTTPSConnectionPool(host='www.ocm.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ocm.co"
-    },
-    {
       "symbol": "6381.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20318,6 +20322,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "6632.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.jvckenwood.com/jp/"
+    },
+    {
       "symbol": "6645.T",
       "reason": "403 Client Error: Forbidden for url: https://www.omron.com/"
     },
@@ -20450,6 +20458,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "6775.T",
+      "reason": "HTTPSConnectionPool(host='www.tb-group.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.t"
+    },
+    {
       "symbol": "6778.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20472,6 +20484,10 @@
     {
       "symbol": "6806.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "6807.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.jae.com/"
     },
     {
       "symbol": "6809.T",
@@ -21047,7 +21063,7 @@
     },
     {
       "symbol": "7524.T",
-      "reason": "HTTPSConnectionPool(host='www.marche.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mar"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "7531.T",
@@ -21156,10 +21172,6 @@
     {
       "symbol": "7723.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "7727.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.oval.co.jp/"
     },
     {
       "symbol": "7730.T",
@@ -21379,7 +21391,7 @@
     },
     {
       "symbol": "8053.T",
-      "reason": "500 Server Error: Internal Server Error for url: https://www.sumitomocorp.com/404/maintenance.html?aspxerrorpath=/"
+      "reason": "HTTPSConnectionPool(host='www.sumitomocorp.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CE"
     },
     {
       "symbol": "8056.T",
@@ -21588,10 +21600,6 @@
     {
       "symbol": "8542.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "8550.T",
-      "reason": "HTTPSConnectionPool(host='www.tochigibank.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ww"
     },
     {
       "symbol": "8554@F.T",
