@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:46:49.455185+00:00",
+  "updated_at": "2026-12-28T20:55:56.606090+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -1975,7 +1975,7 @@
     },
     {
       "name": "AEON KYUSHU CO LTD",
-      "url": "https://www.aeon-kyushu.info/ir/news/",
+      "url": "https://www.aeon-kyushu.info/news/archives/category/notices/",
       "symbol": "2653.T",
       "auto": true
     },
@@ -2025,6 +2025,12 @@
       "name": "TAKACHIHO KOHEKI CO",
       "url": "https://www.takachiho-kk.co.jp/news/notice/?paged=2",
       "symbol": "2676.T",
+      "auto": true
+    },
+    {
+      "name": "TOWARISE CORPORATION",
+      "url": "https://www.towarise.jp/news/",
+      "symbol": "267A.T",
       "auto": true
     },
     {
@@ -11136,6 +11142,12 @@
       "auto": true
     },
     {
+      "name": "SEIWA ELECTRIC MFG CO",
+      "url": "https://www.seiwa.co.jp/news/2024.html",
+      "symbol": "6748.T",
+      "auto": true
+    },
+    {
       "name": "674A.T",
       "url": "https://beyont.jp/news/20261208-200000/",
       "symbol": "674A.T",
@@ -17494,10 +17506,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "1435.T",
-      "reason": "403 Client Error: Forbidden for url: https://corp.robothome.jp/"
-    },
-    {
       "symbol": "1443.T",
       "reason": "HTTPSConnectionPool(host='www.giken-hd.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERT"
     },
@@ -17726,8 +17734,16 @@
       "reason": "HTTPSConnectionPool(host='www.hip-pro.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hi"
     },
     {
+      "symbol": "2137@S.T",
+      "reason": "公式サイトURLなし"
+    },
+    {
       "symbol": "2139.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "2152.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.youji.co.jp/"
     },
     {
       "symbol": "2157.T",
@@ -17736,6 +17752,10 @@
     {
       "symbol": "215A.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "2168.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.pasonagroup.co.jp/"
     },
     {
       "symbol": "2172@S.T",
@@ -17810,6 +17830,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "2335.T",
+      "reason": "503 Server Error: Service Temporarily Unavailable for url: https://www.cubesystem.co.jp/"
+    },
+    {
       "symbol": "2338.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -17840,6 +17864,10 @@
     {
       "symbol": "2413.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "2418.T",
+      "reason": "HTTPSConnectionPool(host='www.tsukada-global.holdings', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(ho"
     },
     {
       "symbol": "2428.T",
@@ -17878,6 +17906,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "2485.T",
+      "reason": "HTTPSConnectionPool(host='www.tear.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tear."
+    },
+    {
       "symbol": "248A.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -17910,12 +17942,8 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "2653.T",
-      "reason": "502 Server Error: Bad Gateway for url: https://www.aeon-kyushu.info/"
-    },
-    {
       "symbol": "2656.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://www.vector.co.jp/"
     },
     {
       "symbol": "2659.T",
@@ -18010,6 +18038,10 @@
       "reason": "HTTPSConnectionPool(host='www.re-marumatu.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: C"
     },
     {
+      "symbol": "2805.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.sbfoods.co.jp/"
+    },
+    {
       "symbol": "2809.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18059,7 +18091,7 @@
     },
     {
       "symbol": "2927.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.ams-life.co.jp/"
+      "reason": "HTTPSConnectionPool(host='www.ams-life.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "2928@S.T",
@@ -18071,7 +18103,7 @@
     },
     {
       "symbol": "2931.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.euglena.jp/"
+      "reason": "503 Server Error: Service Unavailable for url: https://www.euglena.jp/"
     },
     {
       "symbol": "2932.T",
@@ -18191,7 +18223,7 @@
     },
     {
       "symbol": "3071.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.stream-jp.com/"
+      "reason": "HTTPSConnectionPool(host='www.stream-jp.com', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "3075.T",
@@ -18255,7 +18287,7 @@
     },
     {
       "symbol": "3172.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "symbol": "3175.T",
@@ -18355,7 +18387,7 @@
     },
     {
       "symbol": "3290.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "HTTPSConnectionPool(host='www.one-reit.com', port=443): Max retries exceeded with url: /en/ (Caused by NameResolutionError(\"HTTPSConnection(host='www."
     },
     {
       "symbol": "3291.T",
@@ -18390,6 +18422,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3370.T",
+      "reason": "HTTPSConnectionPool(host='www.fujitacorp.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
+    },
+    {
       "symbol": "3372.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18400,6 +18436,10 @@
     {
       "symbol": "3382.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "3386.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.cosmobio.co.jp/"
     },
     {
       "symbol": "3397.T",
@@ -18444,6 +18484,10 @@
     {
       "symbol": "3422.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "3426.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.atomlt.com/"
     },
     {
       "symbol": "3431.T",
@@ -18702,6 +18746,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3840.T",
+      "reason": "HTTPSConnectionPool(host='vixton.co.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
       "symbol": "3848.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18758,6 +18806,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3940.T",
+      "reason": "HTTPSConnectionPool(host='www.nomura-system.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
+    },
+    {
       "symbol": "3944.T",
       "reason": "HTTPSConnectionPool(host='www.furubayashi-shiko.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(ho"
     },
@@ -18791,10 +18843,6 @@
     },
     {
       "symbol": "3988.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "3991.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -18858,8 +18906,16 @@
       "reason": "公式サイトURLなし"
     },
     {
+      "symbol": "4061.T",
+      "reason": "HTTPSConnectionPool(host='www.denka.co.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
       "symbol": "4062.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "4068.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.basis-corp.jp/"
     },
     {
       "symbol": "4071.T",
@@ -19058,12 +19114,12 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "4397.T",
-      "reason": "公式ニュースページを確認できず"
+      "symbol": "4396.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.sts-hd.co.jp/maintenance/"
     },
     {
-      "symbol": "4409.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://toho-chem.co.jp/"
+      "symbol": "4397.T",
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "4414.T",
@@ -19590,10 +19646,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "5304.T",
-      "reason": "HTTPSConnectionPool(host='sec-carbon.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFIC"
-    },
-    {
       "symbol": "5337.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19710,6 +19762,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "5816.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.onamba.co.jp/"
+    },
+    {
       "symbol": "5838.T",
       "reason": "403 Client Error: Forbidden for url: https://www.rakuten-bank.co.jp/"
     },
@@ -19792,10 +19848,6 @@
     {
       "symbol": "5945.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "5946.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.chofu.co.jp/"
     },
     {
       "symbol": "5950.T",
@@ -19950,6 +20002,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "6136.T",
+      "reason": "HTTPSConnectionPool(host='www.osg.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.osg.co"
+    },
+    {
       "symbol": "6138.T",
       "reason": "HTTPSConnectionPool(host='www.dijet.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dije"
     },
@@ -19960,6 +20016,10 @@
     {
       "symbol": "6147@F.T",
       "reason": "公式サイトURLなし"
+    },
+    {
+      "symbol": "6151.T",
+      "reason": "503 Server Error: Service Temporarily Unavailable for url: https://www.nitto-kohki.co.jp/"
     },
     {
       "symbol": "6159.T",
@@ -20286,6 +20346,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "6572.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://open-group.co.jp/"
+    },
+    {
       "symbol": "6579.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20299,6 +20363,10 @@
     },
     {
       "symbol": "6592.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "6596.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -20320,10 +20388,6 @@
     {
       "symbol": "6629.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "6632.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.jvckenwood.com/jp/"
     },
     {
       "symbol": "6645.T",
@@ -20414,10 +20478,6 @@
       "reason": "HTTPSConnectionPool(host='www.hochiki.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE"
     },
     {
-      "symbol": "6748.T",
-      "reason": "HTTPSConnectionPool(host='www.seiwa.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh ke"
-    },
-    {
       "symbol": "6750.T",
       "reason": "403 Client Error: Forbidden for url: https://www.elecom.co.jp/"
     },
@@ -20458,10 +20518,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "6775.T",
-      "reason": "HTTPSConnectionPool(host='www.tb-group.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.t"
-    },
-    {
       "symbol": "6778.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20487,7 +20543,7 @@
     },
     {
       "symbol": "6807.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.jae.com/"
+      "reason": "403 Client Error: Forbidden for url: https://www.jae.com/maintenance/JAE_website_suspension261225.html"
     },
     {
       "symbol": "6809.T",
@@ -20555,7 +20611,7 @@
     },
     {
       "symbol": "6871.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "6877.T",
@@ -20647,6 +20703,10 @@
     },
     {
       "symbol": "6993.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "6994.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -21266,6 +21326,10 @@
       "reason": "503 Server Error: Service Unavailable for url: https://www.fukuvi.co.jp/"
     },
     {
+      "symbol": "7875.T",
+      "reason": "HTTPSConnectionPool(host='www.takedaip-hd.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww"
+    },
+    {
       "symbol": "7894@F.T",
       "reason": "公式サイトURLなし"
     },
@@ -21391,7 +21455,7 @@
     },
     {
       "symbol": "8053.T",
-      "reason": "HTTPSConnectionPool(host='www.sumitomocorp.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CE"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "8056.T",
@@ -21416,6 +21480,14 @@
     {
       "symbol": "8076.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "8085.T",
+      "reason": "HTTPSConnectionPool(host='www.narasaki.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERT"
+    },
+    {
+      "symbol": "8089.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.nice.co.jp/"
     },
     {
       "symbol": "8091.T",
@@ -21500,6 +21572,10 @@
     {
       "symbol": "8247.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "8273.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.izumi.co.jp/"
     },
     {
       "symbol": "8282.T",
@@ -21607,7 +21683,7 @@
     },
     {
       "symbol": "8558.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://www.towabank.co.jp/"
     },
     {
       "symbol": "8559@F.T",
@@ -21735,7 +21811,7 @@
     },
     {
       "symbol": "8904.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://avantia-g.co.jp/"
     },
     {
       "symbol": "8917.T",
@@ -22046,10 +22122,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "9444.T",
-      "reason": "HTTPSConnectionPool(host='www.toshin-group.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
-    },
-    {
       "symbol": "9445.T",
       "reason": "HTTPSConnectionPool(host='www.forvaltel.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www."
     },
@@ -22092,6 +22164,10 @@
     {
       "symbol": "9533.T",
       "reason": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/"
+    },
+    {
+      "symbol": "9535.T",
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "9536.T",
@@ -22178,6 +22254,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "9744.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.meitecgroup-holdings.com/"
+    },
+    {
       "symbol": "9763.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -22235,7 +22315,7 @@
     },
     {
       "symbol": "9867.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "HTTPSConnectionPool(host='www.solekia.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sole"
     },
     {
       "symbol": "9882.T",
