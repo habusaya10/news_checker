@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:55:56.606090+00:00",
+  "updated_at": "2026-12-29T18:05:46.310183+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -9447,7 +9447,7 @@
     },
     {
       "name": "WESCO HOLDINGS INC",
-      "url": "https://www.wescohd.co.jp/news/596",
+      "url": "https://www.wescohd.co.jp/news/564",
       "symbol": "6091.T",
       "auto": true
     },
@@ -17714,6 +17714,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "2009@F.T",
+      "reason": "公式サイトURLなし"
+    },
+    {
       "symbol": "2053.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -17866,10 +17870,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "2418.T",
-      "reason": "HTTPSConnectionPool(host='www.tsukada-global.holdings', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(ho"
-    },
-    {
       "symbol": "2428.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -17963,7 +17963,7 @@
     },
     {
       "symbol": "2678.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://www.askul.co.jp/"
     },
     {
       "symbol": "2683.T",
@@ -18091,7 +18091,7 @@
     },
     {
       "symbol": "2927.T",
-      "reason": "HTTPSConnectionPool(host='www.ams-life.co.jp', port=443): Read timed out. (read timeout=15)"
+      "reason": "403 Client Error: Forbidden for url: https://www.ams-life.co.jp/"
     },
     {
       "symbol": "2928@S.T",
@@ -18223,7 +18223,7 @@
     },
     {
       "symbol": "3071.T",
-      "reason": "HTTPSConnectionPool(host='www.stream-jp.com', port=443): Read timed out. (read timeout=15)"
+      "reason": "503 Server Error: Service Unavailable for url: https://www.stream-jp.com/"
     },
     {
       "symbol": "3075.T",
@@ -18287,7 +18287,7 @@
     },
     {
       "symbol": "3172.T",
-      "reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "3175.T",
@@ -18420,10 +18420,6 @@
     {
       "symbol": "3359.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "3370.T",
-      "reason": "HTTPSConnectionPool(host='www.fujitacorp.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
     },
     {
       "symbol": "3372.T",
@@ -18746,10 +18742,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "3840.T",
-      "reason": "HTTPSConnectionPool(host='vixton.co.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "3848.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18804,10 +18796,6 @@
     {
       "symbol": "3939.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "3940.T",
-      "reason": "HTTPSConnectionPool(host='www.nomura-system.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
     },
     {
       "symbol": "3944.T",
@@ -18904,10 +18892,6 @@
     {
       "symbol": "4059@F.T",
       "reason": "公式サイトURLなし"
-    },
-    {
-      "symbol": "4061.T",
-      "reason": "HTTPSConnectionPool(host='www.denka.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "4062.T",
@@ -19390,6 +19374,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "4752.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.showa-sys-eng.co.jp/"
+    },
+    {
       "symbol": "4755.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19510,10 +19498,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "4995@F.T",
-      "reason": "公式サイトURLなし"
-    },
-    {
       "symbol": "5015.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19535,6 +19519,10 @@
     },
     {
       "symbol": "5033.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "5036.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -20002,12 +19990,12 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "6136.T",
-      "reason": "HTTPSConnectionPool(host='www.osg.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.osg.co"
-    },
-    {
       "symbol": "6138.T",
       "reason": "HTTPSConnectionPool(host='www.dijet.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dije"
+    },
+    {
+      "symbol": "6140.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.asahidia.co.jp/"
     },
     {
       "symbol": "6146.T",
@@ -20127,7 +20115,7 @@
     },
     {
       "symbol": "6317.T",
-      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kiw.co.jp', po"
+      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V"
     },
     {
       "symbol": "6322.T",
@@ -20611,7 +20599,7 @@
     },
     {
       "symbol": "6871.T",
-      "reason": "公式サイトURLなし"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6877.T",
@@ -21234,6 +21222,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "7727.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.oval.co.jp/"
+    },
+    {
       "symbol": "7730.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -21683,7 +21675,7 @@
     },
     {
       "symbol": "8558.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.towabank.co.jp/"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "8559@F.T",
@@ -22171,7 +22163,7 @@
     },
     {
       "symbol": "9536.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://www.saibugas.co.jp/"
     },
     {
       "symbol": "9537.T",
