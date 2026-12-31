@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:09:36.663863+00:00",
+  "updated_at": "2026-12-31T17:58:39.696296+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -445,7 +445,7 @@
     },
     {
       "name": "DAIICHI KENSETSU CORP",
-      "url": "https://www.daiichi-kensetsu.co.jp/news/category/recruit/",
+      "url": "https://www.daiichi-kensetsu.co.jp/news/16768/",
       "symbol": "1799.T",
       "auto": true
     },
@@ -1655,7 +1655,7 @@
     },
     {
       "name": "KYODO PUBLIC RELATIONS CO LTD",
-      "url": "https://www.kyodo-pr.co.jp/topics/management-info/",
+      "url": "https://prri.kyodo-pr.co.jp/opr/3171/",
       "symbol": "2436.T",
       "auto": true
     },
@@ -3657,7 +3657,7 @@
     },
     {
       "name": "PIXTA INC",
-      "url": "https://pixta.co.jp/release",
+      "url": "https://pixta.co.jp/news/2145",
       "symbol": "3416.T",
       "auto": true
     },
@@ -6357,7 +6357,7 @@
     },
     {
       "name": "TOUMEI CO LTD",
-      "url": "https://www.toumei.co.jp/en/ir/news/",
+      "url": "https://www.toumei.co.jp/news/2026/12/new-years-holiday2027/",
       "symbol": "4439.T",
       "auto": true
     },
@@ -7947,7 +7947,7 @@
     },
     {
       "name": "CREATE MEDIC CO",
-      "url": "https://www.createmedic.co.jp/news/",
+      "url": "https://www.createmedic.co.jp/news_detail/id=1901",
       "symbol": "5187.T",
       "auto": true
     },
@@ -8677,10 +8677,8 @@
     },
     {
       "name": "METALART CORP",
-      "url": "https://www.metalart.co.jp/ir/news/",
+      "url": "https://www.metalart.co.jp/news/detail/?id=166",
       "symbol": "5644.T",
-      "per": 7.867812,
-      "pbr": 0.81019145,
       "auto": true
     },
     {
@@ -9527,7 +9525,7 @@
     },
     {
       "name": "SODICK CO LTD",
-      "url": "https://www.sodick.co.jp/ir/irnews.html",
+      "url": "https://www.sodick.co.jp/news/?year=2025",
       "symbol": "6143.T",
       "auto": true
     },
@@ -11425,7 +11423,7 @@
     },
     {
       "name": "FERROTEC CORPORATION",
-      "url": "https://www.ferrotec.co.jp/ir/ir_news_release.php",
+      "url": "https://product.ferrotec.co.jp/news/detail/?news=147",
       "symbol": "6890.T",
       "auto": true
     },
@@ -12090,12 +12088,6 @@
       "auto": true
     },
     {
-      "name": "CHUOU INTERNATIONAL GROUP CO LT",
-      "url": "https://www.cig-ins.co.jp/ir/ir/",
-      "symbol": "7170.T",
-      "auto": true
-    },
-    {
       "name": "IMAMURA SECURITIES CO LTD(THE)",
       "url": "https://www.imamura.co.jp/news/index.html",
       "symbol": "7175.T",
@@ -12265,10 +12257,8 @@
     },
     {
       "name": "ICHIKOH INDUSTRIES",
-      "url": "https://www.ichikoh.com/ir/news/",
+      "url": "https://www.ichikoh.com/ir/calendar.html",
       "symbol": "7244.T",
-      "per": 7.7998433,
-      "pbr": 1.7973104,
       "auto": true
     },
     {
@@ -12541,7 +12531,7 @@
     },
     {
       "name": "REFINVERSE GROUP INC",
-      "url": "https://www.r-inverse.com/news/",
+      "url": "https://www.r-inverse.com/ir/news.html",
       "symbol": "7375.T",
       "auto": true
     },
@@ -12981,7 +12971,7 @@
     },
     {
       "name": "POPLAR CO LTD",
-      "url": "https://www.poplar-cvs.co.jp/ir/release.php",
+      "url": "https://www.poplar-cvs.co.jp/ir/release.php?year=2026",
       "symbol": "7601.T",
       "auto": true
     },
@@ -13339,7 +13329,7 @@
     },
     {
       "name": "RHYTHM CO LTD",
-      "url": "https://www.rhythm.co.jp/ir/ir_newslist.html",
+      "url": "https://www.rhythm.co.jp/news/important.html",
       "symbol": "7769.T",
       "auto": true
     },
@@ -14394,8 +14384,8 @@
       "auto": true
     },
     {
-      "name": "TOYO CORPORATION",
-      "url": "https://www.toyo.co.jp/news/",
+      "name": "TOYO CORPORATION (TOKYO)",
+      "url": "https://www.toyo.co.jp/news/detail/id=47858",
       "symbol": "8151.T",
       "auto": true
     },
@@ -17099,7 +17089,7 @@
     },
     {
       "name": "STRIDERS CORPORATION",
-      "url": "https://www.striders.co.jp/ir/news/",
+      "url": "https://www.striders.co.jp/corporate/news/detail/1380/",
       "symbol": "9816.T",
       "auto": true
     },
@@ -17377,7 +17367,7 @@
     },
     {
       "name": "ASEED HOLDINGS",
-      "url": "https://www.aseed-hd.co.jp/news/",
+      "url": "https://www.aseed-hd.co.jp/news/?y=2026",
       "symbol": "9959.T",
       "auto": true
     },
@@ -17504,10 +17494,6 @@
     {
       "symbol": "1418.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "142A.T",
-      "reason": "HTTPSConnectionPool(host='jinjib.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "1430.T",
@@ -17732,10 +17718,6 @@
     {
       "symbol": "2058@F.T",
       "reason": "公式サイトURLなし"
-    },
-    {
-      "symbol": "211A.T",
-      "reason": "HTTPSConnectionPool(host='cados.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "2124.T",
@@ -17963,7 +17945,7 @@
     },
     {
       "symbol": "2668.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://tabio.com/jp/"
     },
     {
       "symbol": "2669.T",
@@ -18024,10 +18006,6 @@
     {
       "symbol": "2752.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "2753.T",
-      "reason": "HTTPSConnectionPool(host='amiyakitei.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "2762.T",
@@ -18250,10 +18228,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "3083.T",
-      "reason": "HTTPSConnectionPool(host='starseeds.co.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "3087.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18323,7 +18297,7 @@
     },
     {
       "symbol": "3181.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://www.okoku.jp/"
     },
     {
       "symbol": "3183.T",
@@ -18563,7 +18537,7 @@
     },
     {
       "symbol": "3490.T",
-      "reason": "HTTPSConnectionPool(host='www.azplan.co.jp', port=443): Read timed out. (read timeout=15)"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "3492.T",
@@ -18580,6 +18554,10 @@
     {
       "symbol": "3498.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "3501.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.suminoe.jp/"
     },
     {
       "symbol": "3512.T",
@@ -18604,10 +18582,6 @@
     {
       "symbol": "3550.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "3553.T",
-      "reason": "HTTPSConnectionPool(host='www.kyowale.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "3557.T",
@@ -18728,10 +18702,6 @@
     {
       "symbol": "3719.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "3723.T",
-      "reason": "HTTPSConnectionPool(host='www.falcom.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF"
     },
     {
       "symbol": "3747.T",
@@ -18858,10 +18828,6 @@
       "reason": "公式サイトURLなし"
     },
     {
-      "symbol": "3985.T",
-      "reason": "HTTPSConnectionPool(host='temona.co.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "3988.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18979,7 +18945,7 @@
     },
     {
       "symbol": "4177.T",
-      "reason": "HTTPSConnectionPool(host='i-plug.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='i-plug.co.j"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "4179.T",
@@ -19178,10 +19144,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "4440.T",
-      "reason": "HTTPSConnectionPool(host='www.witz-inc.co.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "4441.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19342,6 +19304,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "4625.T",
+      "reason": "HTTPSConnectionPool(host='www.atomix.co.jp', port=443): Read timed out. (read timeout=15)"
+    },
+    {
       "symbol": "4629.T",
       "reason": "HTTPSConnectionPool(host='www.daishin-chemical.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
     },
@@ -19498,10 +19464,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "4920.T",
-      "reason": "HTTPSConnectionPool(host='shikizai.com', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "4923.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19520,6 +19482,10 @@
     {
       "symbol": "4936.T",
       "reason": "403 Client Error: Forbidden for url: https://www.axxzia.co.jp/"
+    },
+    {
+      "symbol": "4958.T",
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "4966.T",
@@ -19671,6 +19637,10 @@
     },
     {
       "symbol": "5261.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "5273.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -20018,10 +19988,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "6093.T",
-      "reason": "HTTPSConnectionPool(host='www.mitra.co.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "6094.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20047,7 +20013,7 @@
     },
     {
       "symbol": "6146.T",
-      "reason": "HTTPSConnectionPool(host='www.disco.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.disc"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6147@F.T",
@@ -20142,10 +20108,6 @@
       "reason": "403 Client Error: Forbidden for url: https://www.smcworld.com/"
     },
     {
-      "symbol": "6279.T",
-      "reason": "HTTPSConnectionPool(host='www.zuiko.co.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "6284.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20167,7 +20129,7 @@
     },
     {
       "symbol": "6317.T",
-      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V"
+      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kiw.co.jp', po"
     },
     {
       "symbol": "6322.T",
@@ -20244,10 +20206,6 @@
     {
       "symbol": "6417.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "6419.T",
-      "reason": "HTTPSConnectionPool(host='www.mars-ghd.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.m"
     },
     {
       "symbol": "6432.T",
@@ -20354,10 +20312,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "6545.T",
-      "reason": "HTTPSConnectionPool(host='iif.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "6552.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20428,10 +20382,6 @@
     {
       "symbol": "6629.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "6632.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.jvckenwood.com/jp/"
     },
     {
       "symbol": "6645.T",
@@ -20591,7 +20541,7 @@
     },
     {
       "symbol": "6807.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "403 Client Error: Forbidden for url: https://www.jae.com/maintenance/JAE_website_suspension261225.html"
     },
     {
       "symbol": "6809.T",
@@ -20687,11 +20637,11 @@
     },
     {
       "symbol": "6915.T",
-      "reason": "HTTPSConnectionPool(host='www.chiyoda-i.co.jp', port=443): Read timed out. (read timeout=15)"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6918.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "HTTPSConnectionPool(host='www.avaldata.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL] record layer failure"
     },
     {
       "symbol": "6923.T",
@@ -20842,10 +20792,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "7127.T",
-      "reason": "HTTPSConnectionPool(host='ikka-holdings.co.jp', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "7131.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -20934,10 +20880,6 @@
       "reason": "HTTPSConnectionPool(host='www.hks-global.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.h"
     },
     {
-      "symbol": "7226.T",
-      "reason": "HTTPSConnectionPool(host='www.kyokuto.com', port=443): Read timed out. (read timeout=15)"
-    },
-    {
       "symbol": "7228.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -21024,10 +20966,6 @@
     {
       "symbol": "7314.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "7318.T",
-      "reason": "HTTPSConnectionPool(host='www.serendip-c.com', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "7326.T",
@@ -21159,6 +21097,10 @@
     },
     {
       "symbol": "7494.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "7500.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -21344,10 +21286,6 @@
     {
       "symbol": "7810.T",
       "reason": "HTTPSConnectionPool(host='www.crossfor.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cro"
-    },
-    {
-      "symbol": "7811.T",
-      "reason": "HTTPSConnectionPool(host='www.npacks.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "7818.T",
@@ -21794,10 +21732,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "8614.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
       "symbol": "8617.T",
       "reason": "HTTPSConnectionPool(host='www.kosei.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kose"
     },
@@ -21946,10 +21880,6 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "8979.T",
-      "reason": "HTTPSConnectionPool(host='www.sp-inv.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.sp-"
-    },
-    {
       "symbol": "9000.T",
       "reason": "公式サイトURLなし"
     },
@@ -22024,10 +21954,6 @@
     {
       "symbol": "9085@S.T",
       "reason": "公式サイトURLなし"
-    },
-    {
-      "symbol": "9104.T",
-      "reason": "HTTPSConnectionPool(host='www.mol.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mol.co"
     },
     {
       "symbol": "9119.T",
@@ -22346,6 +22272,10 @@
       "reason": "403 Client Error: Forbidden for url: https://www.meitecgroup-holdings.com/"
     },
     {
+      "symbol": "9757.T",
+      "reason": "403 Client Error: Forbidden for url: https://hd.funaisoken.co.jp/"
+    },
+    {
       "symbol": "9763.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -22442,6 +22372,10 @@
       "reason": "公式サイトURLなし"
     },
     {
+      "symbol": "9946.T",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.ministop.co.jp/"
+    },
+    {
       "symbol": "9969.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -22455,7 +22389,7 @@
     },
     {
       "symbol": "9994.T",
-      "reason": "HTTPSConnectionPool(host='www.yamaya.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yamaya"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "9996.T",
