@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:58:39.696296+00:00",
+  "updated_at": "2027-01-01T18:08:00.803883+00:00",
   "criteria": {
     "market": "Japan",
     "scope": "all listed equities"
@@ -1055,7 +1055,7 @@
     },
     {
       "name": "CROOZ INC",
-      "url": "https://www.crooz.co.jp/ir/ir_news",
+      "url": "https://crooz.co.jp/post-14743/",
       "symbol": "2138.T",
       "auto": true
     },
@@ -1397,7 +1397,7 @@
     },
     {
       "name": "EPCO CO LTD",
-      "url": "https://www.epco.co.jp/news/",
+      "url": "https://www.epco.co.jp/ir/",
       "symbol": "2311.T",
       "auto": true
     },
@@ -1577,7 +1577,7 @@
     },
     {
       "name": "NIPPON CARE SUPPLY CO",
-      "url": "https://www.caresupply.co.jp/news/",
+      "url": "https://www.caresupply.co.jp/ir/release.html",
       "symbol": "2393.T",
       "auto": true
     },
@@ -1701,7 +1701,7 @@
     },
     {
       "name": "AUN CONSULTINGS INC",
-      "url": "https://www.auncon.co.jp/ir/investor/",
+      "url": "https://www.auncon.co.jp/ir/",
       "symbol": "2459.T",
       "auto": true
     },
@@ -1981,7 +1981,7 @@
     },
     {
       "name": "ASMO CORP",
-      "url": "https://www.asmo1.co.jp/news/",
+      "url": "https://www.asmo1.co.jp/newstopic/",
       "symbol": "2654.T",
       "auto": true
     },
@@ -2269,7 +2269,7 @@
     },
     {
       "name": "NIPPON PRIMEX INC",
-      "url": "https://www.primex.co.jp/ir/news/",
+      "url": "https://www.primex.co.jp/ir/news/?y=2026",
       "symbol": "2795.T",
       "auto": true
     },
@@ -3485,7 +3485,7 @@
     },
     {
       "name": "TOWA FOOD SERVICE CO LTD",
-      "url": "https://www.towafood-net.co.jp/investor_news/",
+      "url": "https://www.towafood-net.co.jp/ir-calendar/",
       "symbol": "3329.T",
       "auto": true
     },
@@ -3781,10 +3781,8 @@
     },
     {
       "name": "&DO HOLDINGS CO LTD",
-      "url": "https://www.housedo.co.jp/news/",
+      "url": "https://www.housedo.co.jp/news/?category=ir",
       "symbol": "3457.T",
-      "per": 14.07204,
-      "pbr": 0.9591089,
       "auto": true
     },
     {
@@ -7287,13 +7285,13 @@
     },
     {
       "name": "ACCESS CO LTD",
-      "url": "https://www.access-company.com/news_event/archives/category/event/",
+      "url": "https://www.access-company.com/news_event/archives/20260917/",
       "symbol": "4813.T",
       "auto": true
     },
     {
       "name": "NEXTWARE",
-      "url": "https://www.nextware.co.jp/ir/ir_news_list/",
+      "url": "https://www.nextware.co.jp/news-list/1896",
       "symbol": "4814.T",
       "auto": true
     },
@@ -9463,7 +9461,7 @@
     },
     {
       "name": "OKUMA CORPORATION",
-      "url": "https://www.okuma.co.jp/news/",
+      "url": "https://www.okuma.co.jp/news/2026_1221/",
       "symbol": "6103.T",
       "auto": true
     },
@@ -10049,7 +10047,7 @@
     },
     {
       "name": "RORZE CORP",
-      "url": "https://www.rorze.com/news_category/ir/",
+      "url": "https://www.rorze.com/news_category/recruit/",
       "symbol": "6323.T",
       "auto": true
     },
@@ -10783,7 +10781,7 @@
     },
     {
       "name": "CRAVIA INC",
-      "url": "https://cravia.jp/news/pr",
+      "url": "https://cravia.jp/ir/schedule",
       "symbol": "6573.T",
       "auto": true
     },
@@ -14225,7 +14223,7 @@
     },
     {
       "name": "SAN-AI OBBLI CO LTD",
-      "url": "https://www.san-ai-obbli.com/news/",
+      "url": "https://www.san-ai-obbli.com/ir/",
       "symbol": "8097.T",
       "auto": true
     },
@@ -14307,7 +14305,7 @@
     },
     {
       "name": "SANGETSU CORPORATION",
-      "url": "https://www.sangetsu.co.jp/company/news/",
+      "url": "https://www.sangetsu.co.jp/company/ir/event/investors_talk.html#sec-02",
       "symbol": "8130.T",
       "auto": true
     },
@@ -15055,7 +15053,7 @@
     },
     {
       "name": "EGUARANTEE INC.",
-      "url": "https://www.eguarantee.co.jp/news/",
+      "url": "https://www.eguarantee.co.jp/ir/event/",
       "symbol": "8771.T",
       "auto": true
     },
@@ -17415,7 +17413,7 @@
     },
     {
       "name": "DAISYO CORP",
-      "url": "https://www.daisyo.co.jp/newsrelease/",
+      "url": "https://www.daisyo.co.jp/company/ir/index.html",
       "symbol": "9979.T",
       "auto": true
     },
@@ -17476,6 +17474,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "1379.T",
+      "reason": "500 Server Error: Internal Server Error for url: https://www.hokto-kinoko.co.jp/"
+    },
+    {
       "symbol": "137A.T",
       "reason": "403 Client Error: Forbidden for url: https://cocolive.co.jp/"
     },
@@ -17514,10 +17516,6 @@
     {
       "symbol": "148A.T",
       "reason": "403 Client Error: Forbidden for url: https://hatchwork.co.jp/"
-    },
-    {
-      "symbol": "1518@F.T",
-      "reason": "公式サイトURLなし"
     },
     {
       "symbol": "151A.T",
@@ -17616,6 +17614,10 @@
       "reason": "HTTPSConnectionPool(host='www.morigumi.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.m"
     },
     {
+      "symbol": "1871.T",
+      "reason": "HTTPSConnectionPool(host='www.psc.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.psc.co"
+    },
+    {
       "symbol": "1878.T",
       "reason": "HTTPSConnectionPool(host='kentaku.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kentaku.co"
     },
@@ -17665,7 +17667,7 @@
     },
     {
       "symbol": "1959.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "HTTPSConnectionPool(host='www.kraftia.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "195A.T",
@@ -17905,6 +17907,10 @@
     },
     {
       "symbol": "248A.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "2491.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -18217,7 +18223,7 @@
     },
     {
       "symbol": "3071.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.stream-jp.com/"
+      "reason": "HTTPSConnectionPool(host='www.stream-jp.com', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "3075.T",
@@ -18396,6 +18402,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3300.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
       "symbol": "3302.T",
       "reason": "HTTPSConnectionPool(host='www.teisen.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tei"
     },
@@ -18414,6 +18424,10 @@
     {
       "symbol": "3359.T",
       "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "3370.T",
+      "reason": "500 Server Error: Internal Server Error for url: https://www.fujitacorp.co.jp/main/"
     },
     {
       "symbol": "3372.T",
@@ -18704,6 +18718,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "3723.T",
+      "reason": "HTTPSConnectionPool(host='www.falcom.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF"
+    },
+    {
       "symbol": "3747.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -18769,6 +18787,10 @@
     },
     {
       "symbol": "3901.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
+      "symbol": "3903.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -19104,6 +19126,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "4404.T",
+      "reason": "公式ニュースページを確認できず"
+    },
+    {
       "symbol": "4414.T",
       "reason": "公式ニュースページを確認できず"
     },
@@ -19302,10 +19328,6 @@
     {
       "symbol": "4619.T",
       "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "4625.T",
-      "reason": "HTTPSConnectionPool(host='www.atomix.co.jp', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "4629.T",
@@ -20129,7 +20151,7 @@
     },
     {
       "symbol": "6317.T",
-      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kiw.co.jp', po"
+      "reason": "HTTPSConnectionPool(host='kiw.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V"
     },
     {
       "symbol": "6322.T",
@@ -20384,6 +20406,10 @@
       "reason": "公式ニュースページを確認できず"
     },
     {
+      "symbol": "6632.T",
+      "reason": "403 Client Error: Forbidden for url: https://www.jvckenwood.com/"
+    },
+    {
       "symbol": "6645.T",
       "reason": "403 Client Error: Forbidden for url: https://www.omron.com/"
     },
@@ -20541,7 +20567,7 @@
     },
     {
       "symbol": "6807.T",
-      "reason": "403 Client Error: Forbidden for url: https://www.jae.com/maintenance/JAE_website_suspension261225.html"
+      "reason": "公式ニュースページを確認できず"
     },
     {
       "symbol": "6809.T",
@@ -20581,7 +20607,7 @@
     },
     {
       "symbol": "6856.T",
-      "reason": "公式ニュースページを確認できず"
+      "reason": "HTTPSConnectionPool(host='www.horiba.com', port=443): Read timed out. (read timeout=15)"
     },
     {
       "symbol": "6857.T",
@@ -20797,10 +20823,6 @@
     },
     {
       "symbol": "7134.T",
-      "reason": "公式ニュースページを確認できず"
-    },
-    {
-      "symbol": "713A.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
@@ -22372,11 +22394,11 @@
       "reason": "公式サイトURLなし"
     },
     {
-      "symbol": "9946.T",
-      "reason": "503 Server Error: Service Unavailable for url: https://www.ministop.co.jp/"
+      "symbol": "9969.T",
+      "reason": "公式ニュースページを確認できず"
     },
     {
-      "symbol": "9969.T",
+      "symbol": "9982.T",
       "reason": "公式ニュースページを確認できず"
     },
     {
